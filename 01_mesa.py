@@ -4,6 +4,7 @@ cliente = {
     "nome": "Ana",
     "pedido": "4521",
     "produto": "Fone de ouvido",
+    "cidade": "São Paulo",
 }
 
 def montar_mesa(instrucoes, cliente, mensagem):
@@ -12,6 +13,7 @@ def montar_mesa(instrucoes, cliente, mensagem):
 <cliente>
 Nome: {cliente['nome']}
 Pedido {cliente['pedido']}: {cliente['produto']}
+Cidade: {cliente['cidade']}
 </cliente>
 
 Cliente: {mensagem}"""
